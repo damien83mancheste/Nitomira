@@ -54,6 +54,29 @@ h1,html[lang=en] h1{font-size:clamp(39px,12.4vw,70px);margin:16px 0 20px}
 .grid{padding:12px 0;gap:0}.grid .feature{grid-template-columns:36px 1fr;gap:16px;padding:24px 24px 24px 0;border-bottom:1px solid var(--line)}.feature>svg{right:0;top:27px}.feature p{max-width:none;font-size:15px}h3{font-size:20px}
 }
 @media(max-width:360px){.actions>*{padding:10px 8px;font-size:13px}}
+html{scroll-padding-top:80px}header{position:sticky;top:0;z-index:10;background:#09090bf7}
+nav{gap:clamp(16px,2vw,32px)}
+.stage{justify-content:space-between;padding-block:72px}
+.note{display:flex;align-items:center;gap:8px;color:#bebdc5}
+.note svg{width:16px}
+.console{position:relative;background:#fffffff7;color:#16161a;width:min(34%,385px);margin-right:5%;border:1px solid #fff9;box-shadow:0 30px 70px #0009,0 0 0 7px #ffffff18;border-radius:19px;overflow:hidden;backdrop-filter:blur(16px)}
+.bar,.request,.console label,.decide{display:flex;align-items:center;gap:10px}
+.bar{padding:14px 23px;border-bottom:1px solid #1e19201a;letter-spacing:.04em;font-weight:800;font-size:14px}
+.bar span{margin-left:auto;font-size:10px;font-weight:700;letter-spacing:1.6px;color:#b5002a;background:#ffe5ec;border-radius:5px;padding:4px 8px}
+.body{padding:24px}
+.avatar{display:grid;place-items:center;border-radius:50%;background:#202027;width:46px;height:46px;font-size:15px;color:white;font-weight:600}
+.request small{display:block;font-size:13px}
+.console h3{margin:21px 0 14px;font-size:21px}
+.console label{cursor:pointer;font-size:15px;font-weight:500;background:#fff;border:1px solid #d9d9e1;border-radius:8px;padding:11px 13px;margin-top:8px}
+.console label:has(:checked){background:#fff2f5;border-color:#ed3055}
+.console label:has(:checked) svg{color:var(--accent)}
+.console input{margin:0 0 0 auto;cursor:pointer}
+.decide{margin-top:22px}.decide button{font-size:14px;padding:12px 8px;flex:1}.decide .primary{flex:1.55}
+.feature{background:transparent;text-align:left;border:0;border-left:1px solid var(--line);border-radius:0;justify-content:stretch;align-content:start}
+.feature:hover{background:transparent;border-color:var(--line)}.feature:focus-visible{outline-offset:4px}
+.grid{padding:39px 0}.feature:first-child{padding-left:0}
+@media(min-width:801px) and (max-width:1050px){.console{width:40%;margin-right:1%}.body{padding:18px}.tools .primary{display:none}.copy{width:57%}.actions>*{font-size:14px;padding:12px}.note{font-size:12px}.head{height:72px}nav{font-size:14px}}
+@media(max-width:800px){.stage{padding:40px 0 48px;gap:38px}.note{justify-content:center}.console{width:min(100%,370px);margin:0}.body{padding:19px}.light{height:510px;width:150%;max-width:970px}.grid .feature{justify-content:stretch}.actions{margin-top:22px}.bar{padding:12px 18px}.note{font-size:12px}.console h3{margin:16px 0 10px}}
+@media(max-width:365px){.decide button{font-size:13px}.body{padding:15px}.console label{font-size:14px}}
 </style></head>
-<body><div id="root"></div><dialog id="demo"></dialog><script src="light.js"></script><script src="site.js"></script></body></html>
-<!-- NITOMIRA AutoSync verified -->
+<body id="home"><div id="root"></div><dialog id="demo"></dialog><script src="light.js"></script><script src="site.js"></script></body></html>
