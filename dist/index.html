@@ -79,11 +79,64 @@ nav{gap:clamp(16px,2vw,32px)}
 @media(max-width:800px){.stage{padding:40px 0 48px;gap:38px}.note{justify-content:center}.console{width:min(100%,370px);margin:0}.body{padding:19px}.light{height:510px;width:150%;max-width:970px}.grid .feature{justify-content:stretch}.actions{margin-top:22px}.bar{padding:12px 18px}.note{font-size:12px}.console h3{margin:16px 0 10px}}
 @media(max-width:365px){.decide button{font-size:13px}.body{padding:15px}.console label{font-size:14px}}
 </style><link rel="stylesheet" href="v4.css"><meta name="description" content="Explore NITOMIRA Connect, an interactive remote support prototype for teams, schools and home workers."></head>
-<body id="home"><div id="root"></div><dialog id="demo"></dialog><script src="light.js"></script><script src="site.js"></script><script src="connect.js"></script><!--Remote46--><style>.nr-pl,:lang(pl).nr-en{display:none!important}:lang(pl).nr-pl{display:inline!important}a.nr-btn{display:inline-block!important;color:white!important;background:#cb0642!important;padding:12px 17px!important;border-radius:10px;font:bold 15px/1.4 system-ui;text-decoration:none;margin:5px}a.nr-btn:hover{text-decoration:underline}.nr46{background:radial-gradient(ellipse at top right,#55102e,transparent 55%),#161620;color:white;padding:clamp(24px,5vw,72px);font:17px/1.55 system-ui}.nr46 strong{display:block;font:bold clamp(28px,4vw,52px)/1.1 system-ui;letter-spacing:-.04em;margin:14px 0}.nr46 small{letter-spacing:.16em;color:#ff789c;font-weight:800}.nr46 p{max-width:700px;color:#dedee9;margin:16px 0}</style><script>(()=>{const root=document.getElementById('root');function update(){
- const actions=root.querySelector('.actions a[href="#how"]')?.parentElement;
- const section=root.querySelector('#solutions');
- if(actions&&!actions.querySelector('.nr-btn')){actions.style.flexWrap='wrap';actions.insertAdjacentHTML('afterbegin',"<span class=\"nr-en\"><a class=\"nr-btn\" href=\"https://nitomira-download.nitomira.workers.dev/\">Get Remote ↗</a></span><span class=\"nr-pl\"><a class=\"nr-btn\" href=\"https://nitomira-download.nitomira.workers.dev/pl/\">Pobierz Remote ↗</a></span>")}
- if(section&&!root.querySelector('#remote'))section.insertAdjacentHTML('beforebegin',"<div class=\"nr46\" id=\"remote\"><small>NITOMIRA REMOTE</small><strong><span class=\"nr-en\">Your Windows PC, on your phone.</span><span class=\"nr-pl\">Twój komputer z Windows w telefonie.</span></strong><p><span class=\"nr-en\">Pair by QR code and control one PC for free. Someone at the PC approves every session. See availability for each platform.</span><span class=\"nr-pl\">Zeskanuj kod QR i steruj jednym komputerem bezpłatnie. Każdą sesję zatwierdza osoba przy komputerze. Sprawdź dostępność aplikacji.</span></p><span class=\"nr-en\"><a class=\"nr-btn\" href=\"https://nitomira-download.nitomira.workers.dev/#ios\">iPhone &amp; iPad ↗</a></span><span class=\"nr-pl\"><a class=\"nr-btn\" href=\"https://nitomira-download.nitomira.workers.dev/pl/#ios\">iPhone i iPad ↗</a></span><span class=\"nr-en\"><a class=\"nr-btn\" href=\"https://nitomira-download.nitomira.workers.dev/#android\">Android ↗</a></span><span class=\"nr-pl\"><a class=\"nr-btn\" href=\"https://nitomira-download.nitomira.workers.dev/pl/#android\">Android ↗</a></span><span class=\"nr-en\"><a class=\"nr-btn\" href=\"https://nitomira-download.nitomira.workers.dev/#setup\">Windows setup ↗</a></span><span class=\"nr-pl\"><a class=\"nr-btn\" href=\"https://nitomira-download.nitomira.workers.dev/pl/#setup\">Konfiguracja Windows ↗</a></span></div>")
+<body id="home"><div id="root"></div><dialog id="demo"></dialog><script src="light.js"></script><script src="site.js"></script><script src="connect.js"></script><style>
+.head .tools a.primary,.stage a.primary{display:inline-flex;align-items:center;gap:9px;padding:13px 19px;border-radius:8px}
+.stage .actions{gap:10px}.stage .btn{padding:13px 18px}.stage .note{background:none;border:0;padding:4px 0;text-decoration:underline;text-underline-offset:4px}
+#remote{padding:60px 0;background:#f6f6f9;color:#191923}
+#remote h2{margin:10px 0 28px;font-size:clamp(30px,4vw,48px);letter-spacing:-.04em}
+.routes{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.routes article{padding:clamp(20px,3vw,36px);border-radius:20px;background:white;border:1px solid #dddde6;display:flex;flex-direction:column;align-items:flex-start}
+.routes h3{margin:10px 0;font-size:26px;line-height:1.2;letter-spacing:-.03em}
+.routes p,#remote aside p{margin:0 0 20px;color:#50505f;font-size:16px;max-width:65ch}
+.routes small,#remote aside small{font-weight:750;color:#bb073a;letter-spacing:.12em}
+.routes .links{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto}
+.routes a,#remote aside a{padding:11px 15px;border-radius:9px;background:#f2f2f6;font-size:15px}
+.routes a:first-child{background:#191923;color:white}
+.routes a:hover,#remote aside a:hover{background:#bf0639;color:white}
+#remote aside{margin-top:20px;padding:clamp(22px,3vw,36px);border-radius:20px;background:linear-gradient(118deg,#181822 60%,#40182c);color:white;display:flex;gap:32px;align-items:center;justify-content:space-between}
+#remote aside h3{margin:9px 0;font-size:24px;line-height:1.25}#remote aside p{color:#dedde6;margin:0}#remote aside small{color:#ff799f}
+.scope75{flex:0 0 31%;min-width:185px;font:600 13px system-ui;color:#e5e4ed}
+.scope75 svg{width:100%;height:auto;display:block;margin-bottom:8px}
+#remote .join75{display:inline-flex;gap:8px;align-items:center;margin-top:26px;color:#bc073b;text-decoration:underline;text-underline-offset:4px}
+@media(max-width:800px){.routes{grid-template-columns:1fr}#remote{padding:36px 0}#remote aside{display:block}.scope75{margin-top:20px;max-width:320px}.head .tools a.primary{padding:9px;font-size:13px}.stage .note{margin:16px auto 0}.stage .actions a{font-size:14px;padding:12px}.head .tools a.primary svg{display:none}}
+@media(max-width:450px){.head .tools a.primary{padding:7px;font-size:12px}.head .logo{font-size:15px;gap:4px}.head .logo svg{width:25px}}
+</style>
+<script>
+(()=>{
+ const originalRender=render
+ function refresh(){
+  const q=s=>document.querySelector(s),t=tr
+  const account='https://nitomira-signup.nitomira.workers.dev/'
+  const download='https://nitomira-download.nitomira.workers.dev/'+(en?'':'pl/')
+  const dashboard=t('Moje konto','My account')
+  q('.head .tools .primary').outerHTML='<a class="primary" href="'+account+'portal">'+dashboard+icon('arrow')+'</a>'
+  q('#nav a').href='#remote';q('#nav a').textContent='Remote'
+  q('.copy .tag').textContent='NITOMIRA REMOTE'
+  q('.copy p').textContent=t('Połącz telefon z komputerem z Windows. Osoba przy komputerze zatwierdza każdą sesję.','Connect your phone to a Windows PC. The person at the computer approves each session.')
+  q('.copy .actions').innerHTML='<a class="primary" href="#remote">'+t('Połącz urządzenia','Connect devices')+icon('down')+'</a><a class="btn" href="'+download+'">'+t('Pobierz Remote','Get Remote')+icon('arrow')+'</a>'
+  q('.copy .note').outerHTML='<button class="note" onclick="startDemo(0)">'+icon('play')+t('Wypróbuj demo bez udostępniania ekranu','Try the demo without sharing your screen')+'</button>'
+  q('#solutions').insertAdjacentHTML('beforebegin',`<section id="remote"><div class="wrap">
+   <div class="label">NITOMIRA REMOTE</div><h2>${t('Jak chcesz się połączyć?','How do you want to connect?')}</h2>
+   <div class="routes">
+   <article><small>01　/　CLOUD</small><h3>${t('Zobacz jedno okno','View one window')}</h3>
+   <p>${t('Zaloguj się na to samo zatwierdzone konto na obu urządzeniach. Na komputerze wybierz „Włącz hosta”, a na telefonie poproś o sesję. Porównaj kody przed zatwierdzeniem.','Use the same approved account on both devices. Select Go online on the PC, then request a session on your phone. Compare the codes before approving.')}</p>
+   <p>${t('Sesja trwa do pięciu minut. Okno jest tylko do podglądu. Rysowanie i pisanie wymaga dodatkowej zgody i działa tylko na tablicy.','Sessions last up to five minutes. Windows are view-only. Drawing and typing require separate permission and work only on the shared board.')}</p>
+   <div class="links"><a href="${account}cloud">${t('Otwórz na telefonie','Open viewer')} ↗</a><a href="${account}host">${t('Otwórz na PC','Open Windows Host')} ↗</a></div></article>
+   <article><small>02　/　CLASSIC</small><h3>${t('Steruj komputerem z telefonu','Control a PC from your phone')}</h3>
+   <p>${t('Najpierw skonfiguruj komputer z Windows. Następnie zainstaluj aplikację na Androidzie lub dodaj aplikację internetową do ekranu głównego na iPhonie lub iPadzie.','Set up the Windows connector first. Then install the Android app or add the web app to your iPhone or iPad Home Screen.')}</p>
+   <p>${t('Sparuj urządzenia zgodnie z instrukcją na komputerze. Nie przekazuj nikomu kodów parowania.','Follow the pairing instructions on your PC. Keep your pairing codes private.')}</p>
+   <div class="links"><a href="${download}#setup">${t('Konfiguracja PC','Windows setup')} ↗</a><a href="${download}#android">Android</a><a href="${download}#ios">iPhone &amp; iPad</a></div></article></div>
+   <aside><div><small>${t('ZAPOWIEDŹ','PREVIEW')}　/　CLOUD 74</small>
+   <h3>${t('Sprawdź obraz bez pokazywania ekranu','Test video without sharing your screen')}</h3>
+   <p>${t('W wersji 74 po zatwierdzeniu sesji wybierz „Test wideo” na komputerze. Sprawdź ruch paska na telefonie. Panel pokazuje opóźnienie, rozdzielczość i liczbę klatek na sekundę.','In version 74, approve the session and select Test video on the PC. Look for a moving bar on your phone. Check round-trip time, resolution and frame rate in the session panel.')}</p></div>
+   <div class="scope75"><svg aria-hidden="true" viewBox="0 0 300 75"><path d="M0 15H300 M0 38H300 M0 61H300" stroke="#ffffff26"/><path d="M0 53L24 45L41 50L62 26L86 42L100 35L129 40L153 16L170 27L201 23L223 38L246 22L266 30L295 12" fill="none" stroke="#58e3b4" stroke-width="3"/><circle cx="295" cy="12" r="4" fill="#58e3b4"/></svg>${t('Przykład','Example')}　24 ms　·　720p　·　12 fps</div></aside>
+   <a class="join75" href="${account}">${t('Pierwsza wizyta? Poproś o dostęp','New to NITOMIRA? Request access')} ↗</a>
+  </div></section>`)
+  q('footer small').textContent=t('Pilotaż · płatności symulowane','Pilot · simulated payments')
+  q('#how .plain').childNodes[0].textContent=t('Zobacz panel demo','Explore the demo dashboard')
+  q('#how .label').textContent=t('Jak działa demo','How the demo works')
  }
- new MutationObserver(update).observe(root,{childList:true,subtree:true});update()
- })()</script><!--EndRemote46--></body></html>
+ render=function(){originalRender();refresh()}
+ refresh()
+})()
+</script></body></html>
