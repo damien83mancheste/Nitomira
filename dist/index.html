@@ -1,144 +1,79 @@
 <!doctype html>
-<html lang="pl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="mark.svg"><title>NITOMIRA — Zdalny dostęp</title>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer"><meta name="description" content="Connect to your Windows PC from Android, iPhone, iPad or a browser. Set up Windows Host and approve desktop control on your PC.">
+<title>Remote access to your Windows PC | NITOMIRA</title>
+<link rel="icon" href="/mark.svg">
 <style>
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:24px}body{margin:0;font:16px/1.55 "Segoe UI",Arial,sans-serif;color:#101014;background:#fbfafb;--accent:#e5093f;--line:#e9e6ea}header,footer,.features{background:white}header{border-bottom:1px solid #eae8ea}.wrap{width:min(1180px,88%);margin:auto}.row,nav,.logo,button,.btn,.ico,.tools{display:flex;align-items:center}.row{justify-content:space-between}.head{height:86px}.logo{font-size:28px;gap:8px;font-weight:750;letter-spacing:-1.5px}.logo svg{width:39px;height:39px}svg{width:21px;height:21px;flex:none}a,button{font:inherit;font-weight:600;text-decoration:none;color:inherit;cursor:pointer}nav{gap:36px;font-size:15px}nav a:hover,footer a:hover,.lang:hover{color:var(--accent)}button,.btn{border-radius:10px;padding:15px 24px;border:1px solid #dddbe0;gap:10px;background:white;justify-content:center;transition:.2s}button:hover,.btn:hover{border-color:#f57a99;background:#fff2f6}.primary{color:white;background:var(--accent);border-color:var(--accent);box-shadow:0 6px 16px #e5093f24}.primary:hover{background:#b40632}.tools{gap:18px}.tools button{font-size:15px;padding:11px 19px}.tools .lang,.menu{border:none;background:none;gap:7px;padding:7px}.menu{display:none}
-.hero{background:linear-gradient(106deg,#ffffff 4%,#fffbfc 53%,#fff5f7);overflow:hidden}.stage{position:relative;display:flex;align-items:center;min-height:clamp(550px,45vw,670px);padding:68px 0}.copy{position:relative;z-index:1;width:55%}.art{position:absolute;right:-2%;width:52%;height:100%;object-fit:contain;mix-blend-mode:multiply;mask-image:linear-gradient(90deg,transparent,#000 19%,#000 90%,transparent),linear-gradient(0deg,transparent,#000 9%,#000 94%,transparent);mask-composite:intersect}
-.tag{display:inline-flex;align-items:center;gap:8px;color:#b90532;background:#fff0f3;border:1px solid #ffd4dd;border-radius:40px;padding:6px 13px;font-weight:600;font-size:14px}.tag svg{width:17px;height:17px}h1,h2,h3,p{margin:0}h1{font-size:clamp(54px,5.65vw,80px);letter-spacing:-.064em;line-height:1.06;margin:23px 0;font-weight:700}em{color:var(--accent);font-style:normal}p{color:#545461}.copy p{font-size:clamp(18px,1.45vw,21px);max-width:505px;line-height:1.55}.actions{display:flex;gap:14px;margin-top:32px;flex-wrap:wrap}.features{border-block:1px solid var(--line)}.grid{display:grid;grid-template-columns:repeat(3,1fr);padding:43px 0}.feature{display:flex;gap:18px;padding:0 32px;border-left:1px solid var(--line)}.feature:first-child{padding-left:0;border:0}.feature:last-child{padding-right:0}.ico{width:54px;height:54px;justify-content:center;background:#fff0f3;color:var(--accent);border-radius:15px;flex:none}.ico svg{width:27px;height:27px}h3{font-size:19px;letter-spacing:-.5px;margin-bottom:5px}.feature p{line-height:1.5}.block{padding:92px 0}.split{display:grid;grid-template-columns:1fr 1fr;gap:8%;align-items:center}.label{font-size:14px;font-weight:700;letter-spacing:1.7px;text-transform:uppercase;color:var(--accent);margin-bottom:14px}h2{font-size:clamp(33px,3.3vw,48px);line-height:1.12;letter-spacing:-.05em;margin-bottom:20px}.step{display:flex;text-align:left;width:100%;margin-top:12px;padding:16px 18px;justify-content:flex-start;border-color:transparent;background:transparent;gap:16px}.step.active{border-color:#fbb9c9;background:white;box-shadow:0 8px 24px #28121b0c}.step span{color:var(--accent);font-size:18px}.step p{font-weight:400;margin-top:5px}.mock{border-radius:26px;background:linear-gradient(135deg,#fff1f4,#ffaabe);padding:64px 11%;text-align:center}.window{background:white;padding:30px;border-radius:18px;box-shadow:0 18px 45px #7c174024}.window .ico,dialog .ico{margin:0 auto 18px}.window button{margin:23px auto 0}.white{background:white}details{border-bottom:1px solid var(--line);padding:20px 0}summary{cursor:pointer;font-size:18px;font-weight:600}details p{margin-top:12px}.about{background:#101014;color:white}.about p{color:#e0dfe6;font-size:18px}.about .label{color:#ff809f}footer .row{padding:32px 0;gap:15px}small{font-size:14px;color:#545461}dialog{width:min(465px,94%);border:0;border-radius:22px;padding:38px;text-align:center;color:inherit}dialog::backdrop{background:#10101499;backdrop-filter:blur(4px)}.close{position:absolute;top:10px;right:10px;border:none;padding:8px}dialog h2{font-size:29px;margin:15px 0}dialog button:not(.close){width:100%;margin-top:12px}.choice{background:#fbf9fa;padding:15px;border-radius:12px;margin:20px 0;text-align:left}.choice label{display:flex;align-items:center;gap:9px;padding:6px 0}input{accent-color:var(--accent);width:18px;height:18px}
-@media(max-width:1000px){nav{gap:17px}.tools{gap:7px}.wrap{width:92%}.feature{padding:0 15px;gap:10px}.feature .ico{width:42px;height:42px}.stage{min-height:510px}.art{width:52%}.copy p{max-width:94%}.split{gap:4%}.actions>*{padding:13px 17px}}
-@media(max-width:800px){.head{height:70px}.menu{display:flex}nav{display:none;position:absolute;background:white;z-index:5;top:70px;left:0;width:100%;padding:25px;box-shadow:0 20px 20px #25121a14}nav.open{display:grid}.stage{display:flex;flex-direction:column;padding:42px 0 0}.copy{width:100%;text-align:center}h1{font-size:clamp(44px,10.3vw,64px);margin:18px 0}.copy p{margin:auto;max-width:530px}.actions{justify-content:center;margin-top:23px}.art{position:static;width:min(100%,490px);height:auto;margin:-4% auto -5%}.grid,.split{grid-template-columns:1fr;gap:24px}.feature,.feature:first-child{padding:0;border:none;gap:17px}.block{padding:55px 0}.wrap{width:89%}.grid{padding:32px 0}.mock{padding:30px 6%}footer .row{flex-wrap:wrap}.tools button{padding:7px 9px}.logo{font-size:23px}.logo svg{width:33px}.tools .primary{display:none}.actions{gap:8px}.actions>*{font-size:14px;padding:13px}.tools .menu{padding-right:0}.window{padding:22px}dialog{padding:30px 20px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-.portrait{width:100%;max-width:392px;justify-self:center;border-radius:22px;box-shadow:0 18px 48px #00000055}.executive h2{margin-bottom:6px}.position{color:#ff809f;font-weight:600;letter-spacing:1px;margin-bottom:24px}.executive p+p{margin-top:16px}@media(min-width:801px){.executive{grid-template-columns:40% 1fr}}@media(max-width:800px){.portrait{max-width:315px}}
- .logo{letter-spacing:-.045em;font-weight:800;font-size:25px}.art{mask-image:none;max-height:94%}html[lang=en] h1{font-size:clamp(44px,5.1vw,72px)}@media(max-width:800px){html[lang=en] h1{font-size:clamp(30px,10vw,55px)}}.tag{border:none;padding:0;background:transparent;text-transform:uppercase;font-size:13px;letter-spacing:1.3px}.tag svg{width:19px;height:19px}.features{position:relative}.about .brandnote{border-left:2px solid #e5093f;padding-left:18px;font-size:16px;color:#eeedf1}.hero{background:linear-gradient(110deg,#fff 25%,#fff8fa)}@media(max-width:800px){.logo{font-size:21px}.art{margin:0 auto}.tag{letter-spacing:1px;font-size:12px}}@media(max-width:390px){h1{font-size:10.6vw}}
-body{--accent:#e90833}
-header,.hero{background:#09090b;color:white}
-header{border-color:#ffffff20}
-.head{height:78px}
-.logo{letter-spacing:.015em;font-size:23px}
-nav a,.lang{font-weight:500;color:#eee}
-.tools .lang:hover,.menu:hover{background:#ffffff18;color:white}
-button,.btn{border-radius:6px}
-.primary{box-shadow:none}
-.tools .primary{padding:10px 18px;font-size:14px}
-.tools .primary svg{width:17px}
-.hero{position:relative;background:radial-gradient(ellipse 42% 65% at 79% 50%,#4a030e,transparent),#09090b}
-.light{position:absolute;width:min(68vw,1100px);height:100%;left:calc(50% - min(12vw,195px));top:0;mask-image:linear-gradient(90deg,transparent 1%,black 30%),linear-gradient(transparent,black 13%,black 86%,transparent);mask-composite:intersect}
-.stage{min-height:clamp(550px,44vw,690px);padding:75px 0}
-.tag{color:#ff4860;letter-spacing:2px;gap:12px;font-size:12px}
-.tag:before{content:'';width:34px;height:2px;background:#ff173f}
-h1,html[lang=en] h1{font-size:clamp(56px,6.35vw,90px);line-height:1.02;letter-spacing:-.061em;margin:22px 0 24px}
-em{color:#ff143b}
-.copy p{font-size:clamp(17px,1.35vw,20px);color:#cccad0;max-width:min(91%,475px)}
-.actions>*{padding:14px 23px;font-size:16px}
-.btn{background:#09090b66;border-color:#ffffff62;gap:17px}
-.btn:hover{background:#ffffff18;border-color:white}
-.note{display:block;color:#a6a6af;font-size:13px;margin-top:16px}
-.grid{padding:44px 0}
-.feature{position:relative;display:grid;grid-template-columns:1fr;gap:13px;padding:0 40px}
-.feature>svg{position:absolute;right:36px;top:7px;transform:rotate(-45deg);transition:.25s}
-.feature:last-child>svg{right:0}
-.feature:hover>svg{transform:translate(3px,-3px) rotate(-45deg)}
-.feature:hover h3,.feature:hover>svg{color:var(--accent)}
-.feature p{font-weight:400;font-size:16px;max-width:310px}
-.feature .ico{background:none;width:36px;height:36px}
-.feature .ico svg{width:34px;height:34px;stroke-width:1.5}
-h3{font-size:22px}
-.mock{background:radial-gradient(ellipse at 70% 20%,#76051d,transparent 70%),#151317;border-radius:12px}
-@media(max-width:1000px){.feature{padding:0 22px}.feature>svg{right:18px}.actions>*{padding:12px 15px}.stage{padding:60px 0}}
-@media(max-width:800px){
-nav{background:#131316}.head{height:70px}.logo{font-size:19px}
-.hero{background:radial-gradient(ellipse 75% 30% at 55% 83%,#500714,transparent),#09090b}
-.stage{padding:42px 0 min(68vw,370px);min-height:0}
-.light{width:min(115%,660px);height:min(71vw,390px);left:50%;transform:translateX(-50%);top:auto;bottom:0;mask-image:linear-gradient(transparent,black 15%,black 88%,transparent)}
-h1,html[lang=en] h1{font-size:clamp(39px,12.4vw,70px);margin:16px 0 20px}
-.copy p{font-size:16px;max-width:450px}.actions>*{font-size:14px;padding:12px;gap:7px}.note{font-size:12px}
-.grid{padding:12px 0;gap:0}.grid .feature{grid-template-columns:36px 1fr;gap:16px;padding:24px 24px 24px 0;border-bottom:1px solid var(--line)}.feature>svg{right:0;top:27px}.feature p{max-width:none;font-size:15px}h3{font-size:20px}
-}
-@media(max-width:360px){.actions>*{padding:10px 8px;font-size:13px}}
-html{scroll-padding-top:80px}header{position:sticky;top:0;z-index:10;background:#09090bf7}
-nav{gap:clamp(16px,2vw,32px)}
-.stage{justify-content:space-between;padding-block:72px}
-.note{display:flex;align-items:center;gap:8px;color:#bebdc5}
-.note svg{width:16px}
-.console{position:relative;background:#fffffff7;color:#16161a;width:min(34%,385px);margin-right:5%;border:1px solid #fff9;box-shadow:0 30px 70px #0009,0 0 0 7px #ffffff18;border-radius:19px;overflow:hidden;backdrop-filter:blur(16px)}
-.bar,.request,.console label,.decide{display:flex;align-items:center;gap:10px}
-.bar{padding:14px 23px;border-bottom:1px solid #1e19201a;letter-spacing:.04em;font-weight:800;font-size:14px}
-.bar span{margin-left:auto;font-size:10px;font-weight:700;letter-spacing:1.6px;color:#b5002a;background:#ffe5ec;border-radius:5px;padding:4px 8px}
-.body{padding:24px}
-.avatar{display:grid;place-items:center;border-radius:50%;background:#202027;width:46px;height:46px;font-size:15px;color:white;font-weight:600}
-.request small{display:block;font-size:13px}
-.console h3{margin:21px 0 14px;font-size:21px}
-.console label{cursor:pointer;font-size:15px;font-weight:500;background:#fff;border:1px solid #d9d9e1;border-radius:8px;padding:11px 13px;margin-top:8px}
-.console label:has(:checked){background:#fff2f5;border-color:#ed3055}
-.console label:has(:checked) svg{color:var(--accent)}
-.console input{margin:0 0 0 auto;cursor:pointer}
-.decide{margin-top:22px}.decide button{font-size:14px;padding:12px 8px;flex:1}.decide .primary{flex:1.55}
-.feature{background:transparent;text-align:left;border:0;border-left:1px solid var(--line);border-radius:0;justify-content:stretch;align-content:start}
-.feature:hover{background:transparent;border-color:var(--line)}.feature:focus-visible{outline-offset:4px}
-.grid{padding:39px 0}.feature:first-child{padding-left:0}
-@media(min-width:801px) and (max-width:1050px){.console{width:40%;margin-right:1%}.body{padding:18px}.tools .primary{display:none}.copy{width:57%}.actions>*{font-size:14px;padding:12px}.note{font-size:12px}.head{height:72px}nav{font-size:14px}}
-@media(max-width:800px){.stage{padding:40px 0 48px;gap:38px}.note{justify-content:center}.console{width:min(100%,370px);margin:0}.body{padding:19px}.light{height:510px;width:150%;max-width:970px}.grid .feature{justify-content:stretch}.actions{margin-top:22px}.bar{padding:12px 18px}.note{font-size:12px}.console h3{margin:16px 0 10px}}
-@media(max-width:365px){.decide button{font-size:13px}.body{padding:15px}.console label{font-size:14px}}
-</style><link rel="stylesheet" href="v4.css"><meta name="description" content="Explore NITOMIRA Connect, an interactive remote support prototype for teams, schools and home workers."></head>
-<body id="home"><div id="root"></div><dialog id="demo"></dialog><script src="light.js"></script><script src="site.js"></script><script src="connect.js"></script><style>
-.head .tools a.primary,.stage a.primary{display:inline-flex;align-items:center;gap:9px;padding:13px 19px;border-radius:8px}
-.stage .actions{gap:10px}.stage .btn{padding:13px 18px}.stage .note{background:none;border:0;padding:4px 0;text-decoration:underline;text-underline-offset:4px}
-#remote{padding:60px 0;background:#f6f6f9;color:#191923}
-#remote h2{margin:10px 0 28px;font-size:clamp(30px,4vw,48px);letter-spacing:-.04em}
-.routes{display:grid;grid-template-columns:1fr 1fr;gap:20px}
-.routes article{padding:clamp(20px,3vw,36px);border-radius:20px;background:white;border:1px solid #dddde6;display:flex;flex-direction:column;align-items:flex-start}
-.routes h3{margin:10px 0;font-size:26px;line-height:1.2;letter-spacing:-.03em}
-.routes p,#remote aside p{margin:0 0 20px;color:#50505f;font-size:16px;max-width:65ch}
-.routes small,#remote aside small{font-weight:750;color:#bb073a;letter-spacing:.12em}
-.routes .links{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto}
-.routes a,#remote aside a{padding:11px 15px;border-radius:9px;background:#f2f2f6;font-size:15px}
-.routes a:first-child{background:#191923;color:white}
-.routes a:hover,#remote aside a:hover{background:#bf0639;color:white}
-#remote aside{margin-top:20px;padding:clamp(22px,3vw,36px);border-radius:20px;background:linear-gradient(118deg,#181822 60%,#40182c);color:white;display:flex;gap:32px;align-items:center;justify-content:space-between}
-#remote aside h3{margin:9px 0;font-size:24px;line-height:1.25}#remote aside p{color:#dedde6;margin:0}#remote aside small{color:#ff799f}
-.scope75{flex:0 0 31%;min-width:185px;font:600 13px system-ui;color:#e5e4ed}
-.scope75 svg{width:100%;height:auto;display:block;margin-bottom:8px}
-#remote .join75{display:inline-flex;gap:8px;align-items:center;margin-top:26px;color:#bc073b;text-decoration:underline;text-underline-offset:4px}
-@media(max-width:800px){.routes{grid-template-columns:1fr}#remote{padding:36px 0}#remote aside{display:block}.scope75{margin-top:20px;max-width:320px}.head .tools a.primary{padding:9px;font-size:13px}.stage .note{margin:16px auto 0}.stage .actions a{font-size:14px;padding:12px}.head .tools a.primary svg{display:none}}
-@media(max-width:450px){.head .tools a.primary{padding:7px;font-size:12px}.head .logo{font-size:15px;gap:4px}.head .logo svg{width:25px}}
-</style>
+*{box-sizing:border-box}html{scroll-padding-top:20px;--red:#cf0b40;--ink:#171726;--line:#dfdfe7}html[lang=en] span[lang=pl],html[lang=pl] span[lang=en]{display:none}
+body{margin:0;color:var(--ink);font:16px/1.55 "Segoe UI",system-ui,sans-serif}a{color:inherit;text-decoration:none;font-weight:650}a:hover{color:var(--red)}button,summary{cursor:pointer}a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #2677dc;outline-offset:4px}
+.wrap{width:min(1160px,90%);margin:auto}.row,nav,.brand,.actions,.btn,.top{display:flex;align-items:center;gap:22px}.row{justify-content:space-between}header{border-bottom:1px solid var(--line)}header .row{min-height:82px}.brand{gap:8px;font-weight:850;letter-spacing:-1px;font-size:22px}.brand img{width:35px}nav{font-size:15px;gap:32px}button{border:1px solid var(--line);border-radius:9px;background:white;font:inherit;font-size:14px;font-weight:650;padding:8px 11px}
+.btn{justify-content:center;color:white;background:var(--red);padding:15px 23px;border-radius:10px;gap:18px}.btn:hover{background:#ae0033;color:white}.top .btn{background:var(--ink);padding:10px 19px;font-size:15px}.top .btn:hover{background:var(--red)}
+.hero{background:linear-gradient(115deg,#fff 20%,#f4f4fa);overflow:hidden;border-bottom:1px solid var(--line)}.hero .wrap{display:grid;grid-template-columns:47% 53%;align-items:center;padding:clamp(54px,6vw,94px) 0}
+small{font-weight:760;color:var(--red);letter-spacing:2px;font-size:13px;text-transform:uppercase}h1,h2,h3,p{margin:0}h1{font-size:clamp(46px,5.2vw,70px);line-height:1.055;letter-spacing:-.058em;margin:16px 0 22px}em{color:var(--red);font-style:normal}.intro p{font-size:clamp(17px,1.45vw,20px);max-width:470px}.actions{margin:28px 0 16px;flex-wrap:wrap;gap:20px}.intro aside{font-size:14px;color:#545566}.intro aside a{color:var(--red);text-decoration:underline;text-underline-offset:3px}p{color:#535567}figure{margin:0;width:109%;pointer-events:none}figure svg{display:block;width:100%}
+section:not(.hero){padding:64px 0}h2{font-size:clamp(30px,3vw,42px);letter-spacing:-.045em;line-height:1.15;margin:8px 0 28px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.tile{padding:26px;border:1px solid var(--line);border-radius:18px;display:flex;flex-direction:column;align-items:flex-start;background:white}.tile svg{width:32px;height:32px;color:var(--red)}h3{font-size:22px;letter-spacing:-.035em;margin:16px 0 7px}.tile p{margin-bottom:24px}.tile a{margin-top:auto;color:var(--red)}.tile a:hover{text-decoration:underline}
+#how{background:var(--ink);color:white}#how small{color:#ff7998}#how p{color:#d1d1df}#how .grid{gap:38px}article{border-top:1px solid #484858;padding-top:19px}article b{color:#ff7998;font-size:14px}article a{text-decoration:underline;text-underline-offset:4px}article a:hover{color:white}details{border-top:1px solid var(--line);padding:18px 0}summary{font-size:18px;font-weight:650}details p{margin-top:10px;max-width:750px}details a{color:var(--red)}footer{border-top:1px solid var(--line);padding:30px 0;font-size:14px}footer .row{flex-wrap:wrap;justify-content:flex-start}footer .brand{margin-right:auto}
+@media(max-width:960px){nav{gap:14px}header .row,.top{gap:12px}.hero .wrap{grid-template-columns:51% 49%}.tile{padding:19px}.actions{gap:14px}.actions .btn{padding:13px 16px}.brand{font-size:19px}}
+@media(max-width:820px){header .row{flex-wrap:wrap;padding:14px 0}nav{order:3;flex-basis:100%;justify-content:space-between;font-size:14px;flex-wrap:wrap;gap:8px}.hero .wrap{grid-template-columns:1fr;padding:38px 0 10px}figure{width:min(100%,550px);margin:auto}.intro p{max-width:590px}h1{font-size:clamp(40px,8vw,60px)}.grid{grid-template-columns:1fr}.tile p{margin-bottom:15px}section:not(.hero){padding:40px 0}#how .grid{gap:23px}.top .btn{padding:9px 12px;font-size:14px}footer .brand{width:100%}}
+@media(max-width:420px){.brand{font-size:16px;gap:4px}.brand img{width:25px}.top{gap:6px}.top .btn,button{padding:9px;font-size:13px}nav{font-size:13px}.actions{font-size:14px}.actions .btn{gap:8px}h1{font-size:clamp(33px,10vw,41px)}}
+</style></head><body id="home">
+<header><div class="wrap row"><a class="brand" href="/"><img alt="" src="/mark.svg">NITOMIRA</a>
+<nav><a href="#remote"><span lang="en">Downloads</span><span lang="pl">Pobieranie</span></a><a href="#how"><span lang="en">How it works</span><span lang="pl">Jak to działa</span></a><a href="/support/"><span lang="en">Support</span><span lang="pl">Pomoc</span></a></nav>
+<div class="top"><button id="lang" type="button" aria-label="Polski">PL</button><a class="btn" href="https://app.nitomira.com/"><span lang="en">Sign in</span><span lang="pl">Zaloguj się</span></a></div></div></header>
+<main><section class="hero"><div class="wrap"><div class="intro">
+<small>NITOMIRA Remote ONE</small>
+<h1><span lang="en">Your PC,<br><em>on your phone.</em></span><span lang="pl">Twój komputer<br><em>w telefonie.</em></span></h1>
+<p><span lang="en">View a window or control your Windows desktop from another device. For full control, someone at the PC must approve each session.</span><span lang="pl">Wyświetl okno lub steruj pulpitem Windows z innego urządzenia. Każdą sesję sterowania musi zatwierdzić osoba przy komputerze.</span></p>
+<div class="actions"><a class="btn" href="https://app.nitomira.com/"><span lang="en">Open Remote ONE</span><span lang="pl">Otwórz Remote ONE</span> →</a><a href="#remote"><span lang="en">Get the apps</span><span lang="pl">Pobierz aplikacje</span> ↓</a></div>
+<aside><span lang="en">New here?</span><span lang="pl">Pierwsza wizyta?</span> <a href="/register/"><span lang="en">Request access</span><span lang="pl">Poproś o dostęp</span></a></aside></div>
+<figure aria-hidden="true"><svg viewBox="0 0 660 428" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<linearGradient id="lid" x2=".7" y2="1"><stop stop-color="#b4b7c6"/><stop offset=".48" stop-color="#252635"/><stop offset="1" stop-color="#838593"/></linearGradient>
+<linearGradient id="metal" x2="0" y2="1"><stop stop-color="#eff0f6"/><stop offset=".4" stop-color="#b8bac7"/><stop offset="1" stop-color="#656779"/></linearGradient>
+<radialGradient id="shade"><stop stop-color="#272037" stop-opacity=".31"/><stop offset="1" stop-color="#322640" stop-opacity="0"/></radialGradient>
+<linearGradient id="wire" x2="1" y2=".25"><stop stop-color="#94003b"/><stop offset=".38" stop-color="#ff174d"/><stop offset=".62" stop-color="#ff92a4"/><stop offset="1" stop-color="#ec0042"/></linearGradient>
+<linearGradient id="wall" x2=".4" y2="1"><stop stop-color="#141322"/><stop offset="1" stop-color="#342037"/></linearGradient>
+<clipPath id="panel"><rect width="458" height="278" rx="7"/></clipPath>
+<g id="art" clip-path="url(#panel)"><rect width="458" height="278" fill="url(#wall)"/><g fill="none" stroke="url(#wire)" stroke-width="1.2"><path d="M-10 175C135 212 112 -48 231 130S354 220 480 32"/><path d="M-10 177C135 206 112 -41 231 131S354 213 480 36"/><path d="M-10 179C135 200 112 -34 231 132S354 206 480 40"/><path d="M-10 181C135 194 112 -27 231 133S354 199 480 44"/><path d="M-10 183C135 188 112 -20 231 134S354 192 480 48"/><path d="M-10 185C135 182 112 -13 231 135S354 185 480 52"/><path d="M-10 187C135 176 112 -6 231 136S354 178 480 56"/><path d="M-10 189C135 170 112 1 231 137S354 171 480 60"/><path d="M-10 191C135 164 112 8 231 138S354 164 480 64"/><path d="M-10 193C135 158 112 15 231 139S354 157 480 68"/><path d="M-10 195C135 152 112 22 231 140S354 150 480 72"/><path d="M-10 197C135 146 112 29 231 141S354 143 480 76"/><path d="M-10 199C135 140 112 36 231 142S354 136 480 80"/><path d="M-10 201C135 134 112 43 231 143S354 129 480 84"/><path d="M-10 203C135 128 112 50 231 144S354 122 480 88"/><path d="M-10 205C135 122 112 57 231 145S354 115 480 92"/><path d="M-10 207C135 116 112 64 231 146S354 108 480 96"/><path d="M-10 209C135 110 112 71 231 147S354 101 480 100"/><path d="M-10 211C135 104 112 78 231 148S354 94 480 104"/><path d="M-10 213C135 98 112 85 231 149S354 87 480 108"/><path d="M-10 215C135 92 112 92 231 150S354 80 480 112"/><path d="M-10 217C135 86 112 99 231 151S354 73 480 116"/><path d="M-10 219C135 80 112 106 231 152S354 66 480 120"/><path d="M-10 221C135 74 112 113 231 153S354 59 480 124"/><path d="M-10 223C135 68 112 120 231 154S354 52 480 128"/><path d="M-10 225C135 62 112 127 231 155S354 45 480 132"/><path d="M-10 227C135 56 112 134 231 156S354 38 480 136"/><path d="M-10 229C135 50 112 141 231 157S354 31 480 140"/><path d="M-10 231C135 44 112 148 231 158S354 24 480 144"/><path d="M-10 233C135 38 112 155 231 159S354 17 480 148"/><path d="M-10 235C135 32 112 162 231 160S354 10 480 152"/><path d="M-10 237C135 26 112 169 231 161S354 3 480 156"/><path d="M-10 239C135 20 112 176 231 162S354 -4 480 160"/><path d="M-10 241C135 14 112 183 231 163S354 -11 480 164"/><path d="M-10 243C135 8 112 190 231 164S354 -18 480 168"/><path d="M-10 245C135 2 112 197 231 165S354 -25 480 172"/><path d="M-10 247C135 -4 112 204 231 166S354 -32 480 176"/><path d="M-10 249C135 -10 112 211 231 167S354 -39 480 180"/><path d="M-10 251C135 -16 112 218 231 168S354 -46 480 184"/><path d="M-10 253C135 -22 112 225 231 169S354 -53 480 188"/><path d="M-10 255C135 -28 112 232 231 170S354 -60 480 192"/></g></g>
+</defs>
+<ellipse cx="341" cy="370" rx="315" ry="29" fill="url(#shade)"/>
+<g transform="translate(93 49)"><rect width="486" height="310" rx="19" fill="#13121e" stroke="url(#lid)" stroke-width="4"/><use href="#art" x="14" y="16"/><circle cx="243" cy="8" r="2.5" fill="#555468"/>
+<path d="M-35 305H521V311Q518 323 486 323H0Q-31 323 -35 311Z" fill="url(#metal)"/><path d="M193 305h100l-7 6h-86z" fill="#9293a2"/></g>
+<ellipse cx="525" cy="398" rx="132" ry="18" fill="url(#shade)"/>
+<g transform="translate(467 144) rotate(6 65 128)"><rect width="132" height="256" rx="24" fill="#12111c" stroke="url(#lid)" stroke-width="4"/>
+<rect x="7" y="7" width="118" height="242" rx="19" fill="#20192c"/>
+<g transform="translate(10 32) scale(.805)"><path d="M0 0H136V239H0Z" fill="#20192c"/><g transform="translate(3 225) rotate(-90) scale(.48 .47)"><use href="#art"/></g></g>
+<rect x="43" y="12" width="46" height="10" rx="5" fill="#090911"/><rect x="44" y="239" width="44" height="3" rx="2" fill="#eeedf7"/></g>
+</svg></figure></div></section>
+<section id="remote" class="wrap"><small><span lang="en">Downloads</span><span lang="pl">Pobieranie</span></small><h2><span lang="en">Choose your device</span><span lang="pl">Wybierz urządzenie</span></h2><div class="grid" id="solutions">
+<div class="tile"><svg aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" fill="none"><path d="M2 4h20v13H2zM8 21h8m-4-4v4"/></svg><h3>Windows Host</h3><p><span lang="en">Install on the PC you want to control. You’ll need an approved account and a one-time download code.</span><span lang="pl">Zainstaluj na komputerze, którym chcesz sterować. Potrzebujesz zatwierdzonego konta i jednorazowego kodu pobrania.</span></p><a href="/windows/"><span lang="en">Get Windows Host</span><span lang="pl">Pobierz Windows Host</span> →</a></div>
+<div class="tile"><svg aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" fill="none"><path d="M5 12a7 7 0 0 1 14 0zM8 6 6 3m10 3 2-3M9 9h.2m5.6 0h.2M5 15h14v4H5zM9 19v2m6-2v2"/></svg><h3>Android</h3><p><span lang="en">Download the Android app or open Remote ONE in Chrome with your approved email.</span><span lang="pl">Pobierz aplikację na Androida lub otwórz Remote ONE w Chrome i użyj zatwierdzonego adresu e-mail.</span></p><a href="/download/#android"><span lang="en">Get the Android app</span><span lang="pl">Pobierz na Androida</span> →</a></div>
+<div class="tile"><svg aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" fill="none"><path d="M7 2h10q2 0 2 2v16q0 2-2 2H7q-2 0-2-2V4q0-2 2-2M10 5h4m-3 14h2"/></svg><h3>iPhone &amp; iPad</h3><p><span lang="en">Open the web app in Safari. Add it to your Home Screen for quick access.</span><span lang="pl">Otwórz aplikację internetową w Safari. Dodaj ją do ekranu początkowego, by mieć ją pod ręką.</span></p><a href="/download/#ios"><span lang="en">See Safari instructions</span><span lang="pl">Zobacz instrukcję dla Safari</span> →</a></div>
+
+</div></section>
+<section id="how"><div class="wrap"><small><span lang="en">How it works</span><span lang="pl">Jak to działa</span></small><h2><span lang="en">Connect to your computer</span><span lang="pl">Połącz się z komputerem</span></h2>
+<div class="grid"><article><b>01</b><h3><span lang="en">Set up your PC</span><span lang="pl">Przygotuj komputer</span></h3><p><span lang="en">Install Windows Host and sign in. For a view-only session, you can also <a href="/host/">share a window in your browser</a>.</span><span lang="pl">Zainstaluj Windows Host i zaloguj się. Jeśli wystarczy podgląd, możesz też <a href="/host/">udostępnić okno w przeglądarce</a>.</span></p></article>
+<article><b>02</b><h3><span lang="en">Link your devices</span><span lang="pl">Połącz urządzenia</span></h3><p><span lang="en">Open Remote ONE on your phone with the same email. Follow the pairing instructions on your PC and keep the code private.</span><span lang="pl">Otwórz Remote ONE na telefonie i użyj tego samego adresu e-mail. Postępuj zgodnie z instrukcjami na komputerze. Zachowaj kod dla siebie.</span></p></article>
+<article><b>03</b><h3><span lang="en">Approve the session</span><span lang="pl">Zatwierdź sesję</span></h3><p><span lang="en">Select your PC in My computers. Check that the codes match on both screens before approving desktop control on the PC.</span><span lang="pl">Wybierz komputer w sekcji Moje komputery. Przed zatwierdzeniem sterowania na komputerze porównaj kody na obu ekranach.</span></p></article>
+</div></div></section>
+<section class="wrap"><h2><span lang="en">Need help?</span><span lang="pl">Potrzebujesz pomocy?</span></h2>
+<details><summary><span lang="en">How do I get an account?</span><span lang="pl">Jak założyć konto?</span></summary><p><span lang="en"><a href="/register/">Request access</a> with your email. Once approved, use that email to sign in on both devices.</span><span lang="pl"><a href="/register/">Poproś o dostęp</a>, podając swój adres e-mail. Po zatwierdzeniu użyj tego adresu na obu urządzeniach.</span></p></details>
+<details><summary><span lang="en">Why is my PC offline?</span><span lang="pl">Dlaczego komputer jest niedostępny?</span></summary><p><span lang="en">Check that the PC is awake, connected to the internet and online in Windows Host. Then refresh My computers. <a href="/status/">Check your connection</a>.</span><span lang="pl">Sprawdź, czy komputer jest włączony, ma internet i jest dostępny w Windows Host. Odśwież listę komputerów. <a href="/status/">Sprawdź połączenie</a>.</span></p></details>
+<details><summary><span lang="en">How do I stop sharing?</span><span lang="pl">Jak zakończyć udostępnianie?</span></summary><p><span lang="en">End the session on your PC or use your browser’s Stop sharing button. If a request is unexpected, decline it and <a href="/support/">contact support</a>.</span><span lang="pl">Zakończ sesję na komputerze lub zatrzymaj udostępnianie w przeglądarce. Jeśli nie spodziewasz się prośby, odrzuć ją i <a href="/support/">skontaktuj się z pomocą</a>.</span></p></details>
+</section></main>
+<footer><div class="wrap row"><a class="brand" href="/"><img src="/mark.svg" alt="">NITOMIRA</a><a href="/start/"><span lang="en">Setup guide</span><span lang="pl">Konfiguracja</span></a><a href="/account/"><span lang="en">My account</span><span lang="pl">Moje konto</span></a><a href="/support/"><span lang="en">Support</span><span lang="pl">Pomoc</span></a><a href="/status/"><span lang="en">Connection check</span><span lang="pl">Test połączenia</span></a></div></footer>
 <script>
-(()=>{
- const originalRender=render
- function refresh(){
-  const q=s=>document.querySelector(s),t=tr
-  const account='/'
-  const download='/download/'+(en?'':'pl/')
-  const dashboard=t('Moje konto','My account')
-  q('.head .tools .primary').outerHTML='<a class="primary" href="'+account+'account/">'+dashboard+icon('arrow')+'</a>'
-  q('#nav a').href='#remote';q('#nav a').textContent='Remote'
-  q('.copy .tag').textContent='NITOMIRA REMOTE'
-  q('.copy p').textContent=t('Połącz telefon z komputerem z Windows. Sterowanie wymaga zgody na komputerze.','Connect your phone to a Windows PC. Desktop control requires approval at the PC.')
-  q('.copy .actions').innerHTML='<a class="primary" href="/start/">'+t('Połącz urządzenia','Connect devices')+icon('arrow')+'</a><a class="btn" href="'+download+'">'+t('Aplikacje mobilne','Mobile apps')+icon('arrow')+'</a>'
-  q('.copy .actions').insertAdjacentHTML('beforeend','<a class="btn" href="/windows/">'+t('Windows MSI','Windows MSI')+icon('arrow')+'</a>')
-  q('.copy .note').outerHTML='<button class="note" onclick="startDemo(0)">'+icon('play')+t('Wypróbuj demo bez udostępniania ekranu','Try the demo without sharing your screen')+'</button>'
-  q('#solutions').insertAdjacentHTML('beforebegin',`<section id="remote"><div class="wrap">
-   <div class="label">NITOMIRA REMOTE</div><h2>${t('Jak chcesz się połączyć?','How do you want to connect?')}</h2>
-   <div class="routes">
-   <article><small>01　/　CLOUD</small><h3>${t('Połącz swoje urządzenia','Connect your devices')}</h3>
-   <p>${t('Zaloguj się na to samo zatwierdzone konto na obu urządzeniach. Na komputerze wybierz „Włącz hosta”, a na telefonie poproś o sesję. Porównaj kody przed zatwierdzeniem.','Use the same approved account on both devices. Select Go online on the PC, then request a session on your phone. Compare the codes before approving.')}</p>
-   <p>${t('Podgląd okna nie daje kontroli nad komputerem. Sterowanie pulpitem wymaga aplikacji Windows Host i dodatkowej zgody na komputerze.','Window sharing is view only. Desktop control requires the Windows Host app and separate approval on the PC.')}</p>
-   <div class="links"><a href="https://app.nitomira.com/">${t('Otwórz na telefonie','Open viewer')} ↗</a><a href="/windows/">${t('Pobierz MSI','Download MSI')} ↓</a><a href="/host/">${t('Otwórz na PC','Open Windows Host')} ↗</a></div></article>
-   <article><small>02　/　REMOTE ONE</small><h3>${t('Steruj komputerem z telefonu','Control a PC from your phone')}</h3>
-   <p>${t('Najpierw skonfiguruj komputer z Windows. Następnie zainstaluj aplikację na Androidzie lub dodaj aplikację internetową do ekranu głównego na iPhonie lub iPadzie.','Set up the Windows connector first. Then install the Android app or add the web app to your iPhone or iPad Home Screen.')}</p>
-   <p>${t('Sparuj urządzenia zgodnie z instrukcją na komputerze. Nie przekazuj nikomu kodów parowania.','Follow the pairing instructions on your PC. Keep your pairing codes private.')}</p>
-   <div class="links"><a href="${download}#setup">${t('Konfiguracja PC','Windows setup')} ↗</a><a href="${download}#android">Android APK</a><a href="${download}#ios">iPhone &amp; iPad · PWA</a></div></article></div>
-   <aside><div><small>${t('DIAGNOSTYKA','DIAGNOSTICS')}　/　CLOUD</small>
-   <h3>${t('Sprawdź obraz bez pokazywania ekranu','Test video without sharing your screen')}</h3>
-   <p>${t('Po zatwierdzeniu sesji wybierz „Test wideo” na komputerze. Sprawdź ruch paska na telefonie. Panel pokazuje opóźnienie, rozdzielczość i liczbę klatek na sekundę.','Approve the session and select Test video on the PC. Look for a moving bar on your phone. Check round-trip time, resolution and frame rate in the session panel.')}</p></div>
-   <div class="scope75"><svg aria-hidden="true" viewBox="0 0 300 75"><path d="M0 15H300 M0 38H300 M0 61H300" stroke="#ffffff26"/><path d="M0 53L24 45L41 50L62 26L86 42L100 35L129 40L153 16L170 27L201 23L223 38L246 22L266 30L295 12" fill="none" stroke="#58e3b4" stroke-width="3"/><circle cx="295" cy="12" r="4" fill="#58e3b4"/></svg>${t('Przykład','Example')}　24 ms　·　720p　·　12 fps</div></aside>
-   <a class="join75" href="https://app.nitomira.com/">${t('Pierwsza wizyta? Poproś o dostęp','New to NITOMIRA? Request access')} ↗</a>
-   <div class="links" style="display:flex;gap:22px;flex-wrap:wrap;margin-top:18px"><a href="/start/">${t('Centrum użytkownika','Customer hub')} →</a><a href="/support/">${t('Pomoc','Support')}</a><a href="/status/">${t('Sprawdź połączenie','Check connection')}</a></div>
-  </div></section>`)
-  q('footer small').textContent=t('Pilotaż · płatności symulowane','Pilot · simulated payments')
-  q('#how .plain').childNodes[0].textContent=t('Zobacz panel demo','Explore the demo dashboard')
-  q('#how .label').textContent=t('Jak działa demo','How the demo works')
- }
- render=function(){originalRender();refresh()}
- refresh()
-})()
+const toggle=document.getElementById('lang')
+function language(code){
+ const pl=code==='pl'
+ document.documentElement.lang=code
+ document.title=pl?'Zdalny dostęp do komputera z Windows | NITOMIRA':'Remote access to your Windows PC | NITOMIRA'
+ toggle.textContent=pl?'EN':'PL'
+ toggle.setAttribute('aria-label',pl?'English':'Polski')
+ for(const a of document.querySelectorAll('a[href^="/download/"]'))a.href=(pl?'/download/pl/':'/download/')+a.hash
+}
+let current=navigator.language.startsWith('pl')?'pl':'en'
+try{current=localStorage.getItem('nit-language')||current}catch{}
+language(current==='pl'?'pl':'en')
+toggle.onclick=()=>{language(document.documentElement.lang==='pl'?'en':'pl');try{localStorage.setItem('nit-language',document.documentElement.lang)}catch{}}
 </script></body></html>
