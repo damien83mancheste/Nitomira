@@ -1,0 +1,18 @@
+name: Check website links
+on:
+  pull_request:
+    paths: ['dist/**', '.tests/**', '.github/workflows/website-checks.yml']
+  push:
+    branches: [main]
+    paths: ['dist/**', '.tests/**', '.github/workflows/website-checks.yml']
+permissions:
+  contents: read
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node .tests/website.mjs
